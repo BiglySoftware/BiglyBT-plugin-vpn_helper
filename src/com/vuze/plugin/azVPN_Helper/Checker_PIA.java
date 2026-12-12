@@ -102,7 +102,7 @@ public class Checker_PIA
 
 	public Checker_PIA(PluginInterface pi) {
 		super(pi);
-		setMinSubnetMaskBitCount(24);
+		setMinSubnetMaskBitCount(16);	// dropped from /24 - a /16 address has been observed in the wild
 		paramUseCLI.addConfigParameterListener(this);
 	}
 
